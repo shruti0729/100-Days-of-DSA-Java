@@ -29,6 +29,15 @@ This repository documents my 100-day journey of mastering Data Structures and Al
 | Level | Beginner to Advanced |
 | Approach | Practical and Interview-Oriented |
 
+## 📊 Current Progress
+
+| Parameter | Progress |
+|---|---|
+| Days Completed | 2/100 |
+| Challenge Progress | 2% |
+| Java Programs Completed | 18 |
+| Current Topic | Java Fundamentals |
+
 ## 🗺️ Learning Roadmap
 
 | Days | Topics |
@@ -46,4 +55,62 @@ This repository documents my 100-day journey of mastering Data Structures and Al
 | 75–78 | Greedy Algorithms |
 | 79–87 | Graphs and Graph Algorithms |
 | 88–96 | Dynamic Programming |
-| 97–100 | Advanced DSA, Revision and Mock
+| 97–100 | Advanced DSA, Revision and Mock Interviews |
+
+The roadmap is flexible and may be accelerated based on learning progress.
+
+## 📈 Daily Progress
+
+| Day | Topics Covered | Programs | Status |
+|---|---|---|---|
+| [Day 01](./Day-01) | Introduction to DSA, Java Fundamentals, JDK, JRE and JVM | 7 | ✅ Completed |
+| [Day 02](./Day-02) | Variables, Constants, Data Types, Type Casting, Scanner and Operators | 11 | ✅ Completed |
+
+## 📂 Repository Structure
+
+- Day-01 — Java and DSA Fundamentals
+- Day-02 — Variables, Data Types, Input and Operators
+- Upcoming day-wise folders
+- README.md — Challenge overview and progress tracker
+
+Each day-wise folder contains Java implementations, coding exercises and relevant study material.
+
+## 🧠 Learning Methodology
+
+- Understand essential theoretical concepts.
+- Implement concepts using Java.
+- Practice relevant interview-oriented problems.
+- Explore brute-force and optimized solutions.
+- Analyze time and space complexity.
+- Perform dry runs and verify edge cases.
+- Revise weak concepts when required.
+- Document daily progress on GitHub and LinkedIn.
+
+## 🛠️ Tools and Technologies
+
+- Java
+- IntelliJ IDEA
+- Git
+- GitHub
+- LeetCode
+
+## 🏆 Expected Outcomes
+
+- Strong understanding of Java and DSA.
+- Improved logical thinking and problem-solving ability.
+- Ability to write efficient and optimized code.
+- Confidence in technical interviews.
+- Consistent coding habits and a structured GitHub portfolio.
+
+## 👩‍💻 Author
+
+**Shruti Chandrashekhar Pawar**
+
+Final Year Computer Engineering Student  
+Aspiring Java Full Stack Developer
+
+GitHub: https://github.com/shruti0729
+
+---
+
+**100 Days. One Commitment. Continuous Improvement.**
