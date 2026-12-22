@@ -33,10 +33,12 @@ This repository documents my 100-day journey of mastering Data Structures and Al
 
 | Parameter | Progress |
 |---|---|
-| Days Completed | 2/100 |
-| Challenge Progress | 2% |
-| Java Programs Completed | 18 |
-| Current Topic | Java Fundamentals |
+| Days Completed | 3/100 |
+| Challenge Progress | 3% |
+| Java Programs Completed | 28 |
+| LeetCode Problems Solved | 2 |
+| Total Coding Exercises | 30 |
+| Current Topic | Conditional Statements and Java Methods |
 
 ## 🗺️ Learning Roadmap
 
@@ -61,15 +63,25 @@ The roadmap is flexible and may be accelerated based on learning progress.
 
 ## 📈 Daily Progress
 
-| Day | Topics Covered | Programs | Status |
+| Day | Topics Covered | Java Programs | LeetCode | Status |
+|---|---|---:|---:|---|
+| [Day 01](./Day-01) | Introduction to DSA, Java Fundamentals, JDK, JRE and JVM | 7 | 0 | ✅ Completed |
+| [Day 02](./Day-02) | Variables, Constants, Data Types, Type Casting, Scanner and Operators | 11 | 0 | ✅ Completed |
+| [Day 03](./Day-03) | If, If-Else, Else-If Ladder, Nested If, Switch, Break, Default and Java Methods | 10 | 2 | ✅ Completed |
+| **Total** | | **28** | **2** | |
+
+## 🧩 LeetCode Problem Tracker
+
+| Day | Problem | Difficulty | Status |
 |---|---|---|---|
-| [Day 01](./Day-01) | Introduction to DSA, Java Fundamentals, JDK, JRE and JVM | 7 | ✅ Completed |
-| [Day 02](./Day-02) | Variables, Constants, Data Types, Type Casting, Scanner and Operators | 11 | ✅ Completed |
+| 03 | [2413. Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | ✅ Solved |
+| 03 | [1523. Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | ✅ Solved |
 
 ## 📂 Repository Structure
 
 - Day-01 — Java and DSA Fundamentals
 - Day-02 — Variables, Data Types, Input and Operators
+- Day-03 — Conditional Statements, Java Methods and LeetCode Solutions
 - Upcoming day-wise folders
 - README.md — Challenge overview and progress tracker
 
@@ -80,6 +92,7 @@ Each day-wise folder contains Java implementations, coding exercises and relevan
 - Understand essential theoretical concepts.
 - Implement concepts using Java.
 - Practice relevant interview-oriented problems.
+- Solve topic-related LeetCode problems on the same day.
 - Explore brute-force and optimized solutions.
 - Analyze time and space complexity.
 - Perform dry runs and verify edge cases.
@@ -106,10 +119,10 @@ Each day-wise folder contains Java implementations, coding exercises and relevan
 
 **Shruti Chandrashekhar Pawar**
 
-Final Year Computer Engineering Student  
-Aspiring Java Full Stack Developer
+**Final Year Computer Engineering Student**  
+**Aspiring Java Full Stack Developer**
 
-GitHub: https://github.com/shruti0729
+**GitHub:** [https://github.com/shruti0729](https://github.com/shruti0729)
 
 ---
 
