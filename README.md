@@ -33,12 +33,12 @@ This repository documents my 100-day journey of mastering Data Structures and Al
 
 | Parameter | Progress |
 |---|---|
-| Days Completed | 3/100 |
-| Challenge Progress | 3% |
-| Java Programs Completed | 28 |
-| LeetCode Problems Solved | 2 |
-| Total Coding Exercises | 30 |
-| Current Topic | Conditional Statements and Java Methods |
+| Days Completed | 4/100 |
+| Challenge Progress | 4% |
+| Java Programs Completed | 45 |
+| LeetCode Problems Solved | 12 |
+| Total Coding Exercises | 57 |
+| Current Topic | Loops, Control Statements and Pattern Printing |
 
 ## 🗺️ Learning Roadmap
 
@@ -68,7 +68,8 @@ The roadmap is flexible and may be accelerated based on learning progress.
 | [Day 01](./Day-01) | Introduction to DSA, Java Fundamentals, JDK, JRE and JVM | 7 | 0 | ✅ Completed |
 | [Day 02](./Day-02) | Variables, Constants, Data Types, Type Casting, Scanner and Operators | 11 | 0 | ✅ Completed |
 | [Day 03](./Day-03) | If, If-Else, Else-If Ladder, Nested If, Switch, Break, Default and Java Methods | 10 | 2 | ✅ Completed |
-| **Total** | | **28** | **2** | |
+| [Day 04](./Day-04) | For Loop, While Loop, Do-While Loop, Break, Continue, Nested Loops, Digit Manipulation and Pattern Printing | 17 | 10 | ✅ Completed |
+| **Total** | | **45** | **12** | |
 
 ## 🧩 LeetCode Problem Tracker
 
@@ -76,16 +77,36 @@ The roadmap is flexible and may be accelerated based on learning progress.
 |---|---|---|---|
 | 03 | [2413. Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | ✅ Solved |
 | 03 | [1523. Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | Easy | ✅ Solved |
+| 04 | [1342. Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | ✅ Solved |
+| 04 | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy | ✅ Solved |
+| 04 | [1281. Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | ✅ Solved |
+| 04 | [2520. Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | ✅ Solved |
+| 04 | [7. Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | ✅ Solved |
+| 04 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | ✅ Solved |
+| 04 | [202. Happy Number](https://leetcode.com/problems/happy-number/) | Easy | ✅ Solved |
+| 04 | [231. Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | ✅ Solved |
+| 04 | [1925. Count Square Sum Triples](https://leetcode.com/problems/count-square-sum-triples/) | Easy | ✅ Solved |
+| 04 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | ✅ Solved |
+
+### LeetCode Statistics
+
+| Difficulty | Problems Solved |
+|---|---:|
+| Easy | 11 |
+| Medium | 1 |
+| Hard | 0 |
+| **Total** | **12** |
 
 ## 📂 Repository Structure
 
 - Day-01 — Java and DSA Fundamentals
 - Day-02 — Variables, Data Types, Input and Operators
-- Day-03 — Conditional Statements, Java Methods and LeetCode Solutions
+- Day-03 — Conditional Statements, Java Methods and Revision Notes
+- Day-04 — Loops, Digit Manipulation, Number Problems and Pattern Printing
 - Upcoming day-wise folders
 - README.md — Challenge overview and progress tracker
 
-Each day-wise folder contains Java implementations, coding exercises and relevant study material.
+Each day-wise folder contains Java implementations, coding exercises and relevant study material. LeetCode progress is documented through the problem tracker.
 
 ## 🧠 Learning Methodology
 
@@ -119,10 +140,10 @@ Each day-wise folder contains Java implementations, coding exercises and relevan
 
 **Shruti Chandrashekhar Pawar**
 
-**Final Year Computer Engineering Student**  
-**Aspiring Java Full Stack Developer**
+Final Year Computer Engineering Student  
+Aspiring Java Full Stack Developer
 
-**GitHub:** [https://github.com/shruti0729](https://github.com/shruti0729)
+**GitHub:** [shruti0729](https://github.com/shruti0729)
 
 ---
 
